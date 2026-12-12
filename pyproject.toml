@@ -41,7 +41,7 @@ dev = [
     "griffelib>=2",
     "pytest>=9.2.0",
     "pyupgrade>=3.22.0",
-    "reccy",
+    "reccy>=0.3.0",
     "ruff>=0.17.6",
     "ty>=1.0.0",
     "tyro",
@@ -51,7 +51,7 @@ dev = [
 exclude-newer = "1 week"
 
 [tool.uv.sources]
-reccy = { git = "ssh://git@github.com/rec/reccy.git", branch = "main" }
+reccy = { git = "ssh://git@github.com/rec/reccy.git",  tag = "v0.3.0"}
 
 [tool.reccy.documentation]
 extensions = ["scripts/griffe_tinkly.py"]
