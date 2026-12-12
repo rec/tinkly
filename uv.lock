@@ -3,7 +3,7 @@ revision = 3
 requires-python = ">=3.12"
 
 [options]
-exclude-newer = "2026-12-05T23:18:01.2066Z"
+exclude-newer = "2026-12-05T23:18:14.882584Z"
 exclude-newer-span = "P1W"
 
 [[package]]
@@ -317,7 +317,7 @@ wheels = [
 
 [[package]]
 name = "tinkly"
-version = "0.2.2"
+version = "0.3.0"
 source = { editable = "." }
 
 [package.dev-dependencies]
