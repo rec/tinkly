@@ -39,6 +39,7 @@ testpaths = ["tests"]
 dev = [
     "griffelib>=2",
     "pytest>=9.2.0",
+    "pytest-xdist>=3.8.0",
     "pyupgrade>=3.22.0",
     "reccy>=0.3.0",
     "ruff>=0.17.6",
