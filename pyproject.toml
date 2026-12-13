@@ -33,7 +33,6 @@ quote-style = "single"
 select = ["B", "E", "F", "I"]
 
 [tool.pytest.ini_options]
-pythonpath = ["."]
 testpaths = ["tests"]
 
 [dependency-groups]
